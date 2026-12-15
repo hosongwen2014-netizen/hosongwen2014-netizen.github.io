@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const form = document.getElementById("contactForm");
     if (!form) return;
 
-    const ENDPOINT = "https://formsubmit.co/ajax/hosongwen2014@gmail.com";
+    const ENDPOINT = "https://formsubmit.co/ajax/64701cab02c46343e5692a9c03582ee0";
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
