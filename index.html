@@ -3,80 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>18 EITHING SARL - Expertise & Logistics- Accompagnement psychologique</title>
+    <title>18 EITHING SARL | Conseil, logistique de santé et commerce</title>
+    <meta name="description" content="18 EITHING SARL : accompagnement psychologique et organisationnel, management en logistique de santé, événementiel et prêt-à-porter. 18Eithing, everything you need.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
-<body> 
-    <header>
-        <nav class="navbar">
-         <div class="logo" style="background-color: white; padding: 6px; border-radius: 8px; display: inline-block;"><img src="logo.jpeg" alt="18 EITHING SARL Logo" style="height: 55px; vertical-align: middle; display: block;"></div>
-            <ul class="nav-links">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#about">À propos</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+<body>
+
+    <div class="ticker" aria-label="18Eithing, everything you need. Conseils et assistance.">
+        <div class="ticker-track" aria-hidden="true">
+            <span>18Eithing, everything you need ◆</span>
+            <span>Conseils &amp; assistance ◆</span>
+            <span>Psychologie du travail ◆</span>
+            <span>Logistique de santé ◆</span>
+            <span>Événementiel ◆</span>
+            <span>Prêt-à-porter ◆</span>
+            <span>18Eithing, everything you need ◆</span>
+            <span>Conseils &amp; assistance ◆</span>
+            <span>Psychologie du travail ◆</span>
+            <span>Logistique de santé ◆</span>
+            <span>Événementiel ◆</span>
+            <span>Prêt-à-porter ◆</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#accueil" aria-label="18 EITHING SARL, accueil">
+                <span class="brand-num">18</span>
+                <span class="brand-name">EITHING</span>
+            </a>
+            <nav id="menu" class="nav" aria-label="Navigation principale">
+                <a href="#accueil">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a class="btn btn-gold btn-small" href="#contact">Nous contacter</a>
+                <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
     </header>
 
-    <section id="accueil" class="hero">
-    <h1>Bienvenue chez 18 EITHING SARL</h1>
-    <p class="slogan" style="font-style: italic; font-weight: 600; color: #f39c12; margin-bottom: 10px;">18Eithing, everything you need.</p>
-    <p>Votre partenaire de confiance en Conseil Psychologie, Logistique de santé et Commerce général.</p>
-    <a href="#contact" class="btn" style="margin-top: 15px;">Nous contacter</a>
-</section>
+    <main>
+        <section id="accueil" class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow eyebrow-light">Conseils &amp; assistance</p>
+                    <h1>Bienvenue chez 18 EITHING SARL</h1>
+                    <p class="slogan">18Eithing, everything you need.</p>
+                    <p class="lead">Votre partenaire de confiance en Conseil Psychologie, Logistique de santé et Commerce général.</p>
+                    <div class="hero-buttons">
+                        <a class="btn btn-gold" href="#contact">Nous contacter</a>
+                        <a class="btn btn-outline" href="#services">Découvrir nos services</a>
+                    </div>
+                </div>
+                <img class="hero-logo" src="logo.jpeg" width="1207" height="864" alt="Enseigne 18 EITHING SARL, Conseils et assistance">
+            </div>
+        </section>
 
-    <section id="about" class="container">
-        <h2>À propos de nous</h2>
-        <p>18 EITHING SARL est une structure dynamique dédiée à l'accompagnement Psychologique et organisationnel, le Management en Logistique de Santé et les solutions commerciales sur mesure.</p>
-    </section>
+        <section id="about" class="section section-cream">
+            <div class="wrap narrow">
+                <p class="eyebrow">À propos</p>
+                <h2>À propos de <span class="accent">nous.</span></h2>
+                <p class="body-text">18 EITHING SARL est une structure dynamique dédiée à l'accompagnement psychologique et organisationnel, le management en logistique de santé et les solutions commerciales sur mesure.</p>
+            </div>
+        </section>
 
-    <section id="services" class="container bg-light">
-        <h2>Nos Services</h2>
-        <div class="services-grid">
-            <div class="card">
-                <h3>Conseil</h3>
-                <p> Accompagnement Psychologique au travail et en Organisation.</p>
+        <section id="services" class="section section-sand">
+            <div class="wrap">
+                <p class="eyebrow">Nos services</p>
+                <h2>Trois pôles, <span class="accent">un seul interlocuteur.</span></h2>
+                <div class="cards">
+                    <article class="card card-navy">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Conseil</h3>
+                        <p>Accompagnement psychologique au travail et en organisation.</p>
+                    </article>
+                    <article class="card card-copper">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 9.4 7.5 4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+                        </div>
+                        <h3>Logistique</h3>
+                        <p>Management de la chaîne d'approvisionnement, entreposage et optimisation des SIGL.</p>
+                    </article>
+                    <article class="card card-gold">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        </div>
+                        <h3>Commerce</h3>
+                        <p>Événementiel, entertainment et prêt-à-porter.</p>
+                    </article>
+                </div>
             </div>
-            <div class="card">
-                <h3>Logistique</h3>
-                <p> Management de la chaîne d'approvisionnement, entreposage et Optimisation des SIGL.</p>
+        </section>
+
+        <section id="contact" class="section section-cream">
+            <div class="wrap contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Contactez-<span class="accent">nous.</span></h2>
+                    <dl class="contact-info">
+                        <div>
+                            <dt>E-mail direct</dt>
+                            <dd>contact@18eithing.bj</dd>
+                        </div>
+                        <div>
+                            <dt>Téléphone</dt>
+                            <dd><a href="tel:+2290144669587">+229 01 44 66 95 87</a></dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <form id="contactForm" class="form-card" novalidate>
+                    <div class="field">
+                        <label for="nom">Votre nom</label>
+                        <input id="nom" name="nom" type="text" placeholder="Nom et prénom" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Votre e-mail</label>
+                        <input id="email" name="email" type="email" placeholder="vous@exemple.com" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="pays">Votre pays</label>
+                        <select id="pays" name="pays" required>
+                            <option value="" disabled selected>Sélectionnez votre pays</option>
+                            <option value="Bénin">Bénin</option>
+                            <option value="Mali">Mali</option>
+                            <option value="Togo">Togo</option>
+                            <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="message">Votre message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Votre projet, vos questions…" required></textarea>
+                    </div>
+                    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <button type="submit" class="btn btn-navy">Envoyer</button>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
             </div>
-            <div class="card">
-                <h3>Commerce</h3>
-                <p>Evenementiel Entertainment et Prêt-à-porter.</p>
-            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p class="footer-brand">18 EITHING SARL</p>
+            <p class="footer-copy">&copy; 2026 18 EITHING SARL, tous droits réservés.</p>
         </div>
-    </section>
-
-  <section id="contact" class="container">
-        <h2>Contactez-nous</h2>
-        <form id="contactForm">
-            <input type="text" name="nom" placeholder="Votre nom" required>
-            <input type="email" name="email" placeholder="Votre e-mail" required>
-            
-            <select name="pays" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
-                <option value="" disabled selected>Sélectionnez votre pays</option>
-                <option value="benin">Bénin</option>
-                <option value="mali">Mali</option>
-                <option value="togo">Togo</option>
-                <option value="cote-divoire">Côte d'Ivoire</option>
-                <option value="autre">Autre</option>
-            </select>
-
-            <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-            <button type="submit" class="btn">Envoyer</button>
-        </form>
-        
-        <div class="contact-info">
-            <p>E-mail direct : <strong>contact@18eithing.bj</strong></p>
-            <p>Téléphone : <strong><a href="tel:+2290144669587">+229 01 44 66 95 87</a></strong></p>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 18 EITHING SARL - Tous droits réservés.</p>
     </footer>
 
     <script src="script.js"></script>
