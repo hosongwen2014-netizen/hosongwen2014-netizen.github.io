@@ -87,6 +87,7 @@ a { color: inherit; }
     text-decoration: none;
     min-width: 0;
 }
+.brand-logo { height: 46px; width: auto; border-radius: 8px; border: 2px solid var(--cream); background: #fff; }
 .brand-num {
     font-family: var(--serif);
     font-weight: 700;
@@ -273,7 +274,8 @@ section[id] { scroll-margin-top: 60px; }
     .wrap { padding-left: 20px; padding-right: 20px; }
     .header-inner { padding: 12px 20px; }
     .hero { padding: 72px 0 80px; }
-    .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 56px; }
+    .hero-text { max-width: 720px; }
+    .brand-logo { height: 56px; }
     .hero h1 { font-size: 64px; }
     .slogan { font-size: 25px; }
     .lead { font-size: 17px; }
