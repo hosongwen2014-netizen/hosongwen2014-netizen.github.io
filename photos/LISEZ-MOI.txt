@@ -1,0 +1,9 @@
+PHOTOS DU SITE 18 EITHING SARL
+
+Mettez ici vos photos, avec ces noms :
+photo1.jpg, photo2.jpg, photo3.jpg ... jusqu'à photo12.jpg
+(les formats jpg, jpeg, png et webp marchent).
+
+Le site les affiche tout seul dans la bande qui défile, en bas de la page.
+Pour changer une photo, remplacez le fichier par un autre du même nom.
+Pour l'enlever, supprimez-le.

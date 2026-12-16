@@ -63,3 +63,42 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
+/* Bande de photos : prend automatiquement les fichiers du dossier "photos"
+   nommés photo1, photo2 ... photo12 (jpg, jpeg, png ou webp).
+   S'il n'y en a aucun, les vignettes de couleur restent affichées. */
+(function () {
+    var track = document.querySelector('.gallery-track');
+    if (!track) return;
+    var EXTS = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG'];
+    var MAX = 12;
+    var found = new Array(MAX + 1);
+    var pending = MAX;
+
+    function finish() {
+        var urls = found.filter(Boolean);
+        if (!urls.length) return;
+        var items = [];
+        while (items.length < 6) {
+            urls.forEach(function (u) { items.push(u); });
+        }
+        var html = '';
+        for (var round = 0; round < 2; round++) {
+            items.forEach(function (u) {
+                html += '<figure class="tile tile-photo"><img src="' + u + '" alt="Photo 18 EITHING SARL" loading="lazy"></figure>';
+            });
+        }
+        track.innerHTML = html;
+    }
+
+    function tryIndex(i, e) {
+        if (e >= EXTS.length) { if (--pending === 0) finish(); return; }
+        var url = 'photos/photo' + i + '.' + EXTS[e];
+        var img = new Image();
+        img.onload = function () { found[i] = url; if (--pending === 0) finish(); };
+        img.onerror = function () { tryIndex(i, e + 1); };
+        img.src = url;
+    }
+
+    for (var i = 1; i <= MAX; i++) tryIndex(i, 0);
+})();

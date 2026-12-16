@@ -265,6 +265,7 @@ h2 { font-size: 30px; line-height: 1.1; color: var(--navy); margin-bottom: 12px;
 .tile-gold { background: var(--gold); color: var(--navy); }
 .tile-soft { background: #2A4A7F; color: #fff; }
 .tile-sand { background: var(--sand); color: var(--navy); }
+.tile-photo { background: var(--navy-soft); }
 
 /* Pied de page */
 .site-footer { background: var(--navy-deep); padding: 20px 0 24px; }
